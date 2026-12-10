@@ -1,5 +1,5 @@
 print("The reading club")
-print("Library hall")
+print("Community room")
 print("18 : 00")
 print("a book")
 print("5+3")

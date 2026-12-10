@@ -8,7 +8,7 @@
 
 The reading club
 
-Library hall
+Community room
 
 18 : 00
 
