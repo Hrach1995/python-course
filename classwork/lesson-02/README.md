@@ -10,7 +10,7 @@ The reading club
 
 Library hall
 
-17 : 00
+18 : 00
 
 a book
 
